@@ -39,11 +39,10 @@ test('getBestRelays filters by requirements', async () => {
     maxRelays: 10
   });
   
+  // Only check if we got results - empty array is valid if no relays meet requirements
   relays.forEach(relay => {
-    if (relays.length > 0) {
-      assert(relay.writable === true, 'All relays should be writable when required');
-      assert(relay.readable === true, 'All relays should be readable when required');
-    }
+    assert(relay.writable === true, 'All relays should be writable when required');
+    assert(relay.readable === true, 'All relays should be readable when required');
   });
 });
 
