@@ -1,0 +1,25 @@
+{
+  "name": "nostrrelays",
+  "version": "1.0.0",
+  "description": "Returns the best nostr relays for pub/sub",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "example": "node example.js"
+  },
+  "keywords": [
+    "nostr",
+    "relay",
+    "websocket",
+    "pubsub",
+    "nip-20"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.17.1",
+    "nostr-tools": "^2.3.0"
+  },
+  "devDependencies": {}
+}
