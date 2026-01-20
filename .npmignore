@@ -1,0 +1,7 @@
+test.js
+example.js
+.git
+.gitignore
+node_modules
+*.log
+.env
